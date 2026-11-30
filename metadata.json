@@ -1,0 +1,6 @@
+{
+  "name": "Suspicious Website and URL Detection",
+  "description": "A defensive cybersecurity dashboard that inspects URLs using transparent heuristic checks to calculate risk scores and classify links into LOW, MEDIUM, or HIGH risk without visiting them.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
